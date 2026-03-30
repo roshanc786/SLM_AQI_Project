@@ -1,0 +1,3 @@
+Model,Imputation,RMSE,MAE,R2
+FT-Transformer,Median,204.7446,153.6531,-1.2894
+FT-Transformer,SLM,205.7386,154.9753,-1.3116
